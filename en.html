@@ -18,7 +18,7 @@ Developer: KaneVan Studio</p>
 <ul>
 <li>Frequlio does not require an account.</li>
 <li>Frequlio does not send your data to developer-operated servers. The developer operates no server for this app.</li>
-<li>Frequlio contains no ads and no third-party analytics, tracking or crash-reporting SDKs.</li>
+<li>Frequlio contains no ads and no third-party analytics, tracking or crash-reporting SDKs. The Google Play Billing Library used for Pro purchases sends its own operational logs to Google (see Section 6).</li>
 <li>Diagnostic records are stored only on your device, and you can delete them at any time.</li>
 <li>Frequlio is free to download and use. Advanced features are available through a one-time Frequlio Pro purchase; payment is handled by Google Play, and Frequlio does not receive your card number.</li>
 </ul>
@@ -100,7 +100,7 @@ Developer: KaneVan Studio</p>
 
 <h2>6. Third-party components</h2>
 <p>The app uses open-source libraries for its interface, network connections and local storage (the list is available in the app under Settings → Open-source licenses). These libraries run on your device and do not collect your data for their developers.</p>
-<p>Pro purchases use the Google Play Billing Library provided by Google. It handles purchases and purchase checks through the Google Play Store on your device, and Google processes the related data under its own policies.</p>
+<p>Pro purchases use the Google Play Billing Library provided by Google. It handles purchases and purchase checks through the Google Play Store on your device, and Google processes the related data under its own policies. The library also uses a Google data transport component to send its own operational logs (log source PLAY_BILLING_LIBRARY) to Google. Google defines what these logs contain; Frequlio cannot read, change or turn them off, and does not receive them.</p>
 <p>If you install the app from Google Play, Google may process installation and device information under its own policies. That processing is governed by Google’s privacy policy.</p>
 
 <h2>7. Managing your data</h2>

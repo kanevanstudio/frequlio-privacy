@@ -18,7 +18,7 @@
 <ul>
 <li>Frequlio 不需要註冊帳號。</li>
 <li>Frequlio 不會把你的資料傳送到開發者的伺服器；開發者沒有為這個 App 架設任何伺服器。</li>
-<li>Frequlio 沒有廣告，也沒有內建分析、追蹤或當機回報的第三方 SDK。</li>
+<li>Frequlio 沒有廣告，也沒有內建分析、追蹤或當機回報的第三方 SDK。購買 Pro 使用的 Google Play 帳單程式庫會把它自己的運作紀錄傳給 Google（見第 6 節）。</li>
 <li>診斷紀錄只存在你的裝置上，你可以隨時刪除。</li>
 <li>Frequlio 可免費下載使用；進階功能可一次購買 Frequlio Pro，付款由 Google Play 處理，Frequlio 不會收到你的信用卡號。</li>
 </ul>
@@ -100,7 +100,7 @@
 
 <h2>6. 第三方元件</h2>
 <p>App 使用開源函式庫來建構介面、進行網路連線與本機儲存（清單可在 App 的「設定 → 開源授權」查看）。這些函式庫在你的裝置上執行，不會為其開發者蒐集你的資料。</p>
-<p>購買 Pro 使用 Google 提供的 Google Play 帳單程式庫（Google Play Billing Library），它透過裝置上的 Google Play 商店處理購買與查詢購買狀態，相關資料由 Google 依其政策處理。</p>
+<p>購買 Pro 使用 Google 提供的 Google Play 帳單程式庫（Google Play Billing Library），它透過裝置上的 Google Play 商店處理購買與查詢購買狀態，相關資料由 Google 依其政策處理。這個程式庫也會透過 Google 的資料傳輸元件，把它自己的運作紀錄（記錄來源為 PLAY_BILLING_LIBRARY）傳送給 Google；紀錄內容由 Google 定義，Frequlio 無法讀取、修改或關閉，也不會收到這些紀錄。</p>
 <p>如果你是從 Google Play 安裝本 App，Google 可能依其自身的政策處理安裝與裝置相關資訊；那部分由 Google 的隱私權政策規範。</p>
 
 <h2>7. 你可以怎麼管理自己的資料</h2>
