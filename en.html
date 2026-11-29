@@ -20,6 +20,7 @@ Developer: KaneVan Studio</p>
 <li>Frequlio does not send your data to developer-operated servers. The developer operates no server for this app.</li>
 <li>Frequlio contains no ads and no third-party analytics, tracking or crash-reporting SDKs.</li>
 <li>Diagnostic records are stored only on your device, and you can delete them at any time.</li>
+<li>Frequlio is free to download and use. Advanced features are available through a one-time Frequlio Pro purchase; payment is handled by Google Play, and Frequlio does not receive your card number.</li>
 </ul>
 
 <h2>1. Information the app accesses</h2>
@@ -55,6 +56,10 @@ Developer: KaneVan Studio</p>
 <h3>App settings</h3>
 <p>Your chosen theme mode (follow system, light or dark), app language (follow system, Traditional Chinese or English) and Wi-Fi page display settings (hide Wi-Fi and Bluetooth addresses, hide weak networks) are stored on the device. Your home screen favorites are saved on your device. This setting stores only the IDs of the tools you select.</p>
 
+<h3>Purchasing Frequlio Pro</h3>
+<p>Frequlio Pro is a one-time in-app purchase with no subscription. When you buy it, payment is handled by Google Play. Frequlio does not receive your card number or other payment details; it receives the product, purchase state and purchase token needed to confirm Pro access, and remembers on your phone whether Pro has been confirmed. This information is not sent to the developer, and the developer runs no server for it.</p>
+<p>To confirm Pro access, each time the app opens or returns to the foreground it asks Google Play, through the Google Play Store on your device, which purchases this Google account owns. If it can't connect, it keeps the last confirmed result. How Google handles purchase and account data is governed by Google's privacy policy and the Google Play Terms of Service.</p>
+
 <h2>2. Location permission</h2>
 <p>Android requires an app to hold the precise location permission, and requires the device’s location service to be turned on, before the app can read the list of nearby Wi-Fi networks. Android requires this because nearby Wi-Fi information can technically be used to estimate where a device is.</p>
 <p>Frequlio uses this permission for two things only: reading nearby Wi-Fi scan results, and, on Android 6 to 11, scanning for nearby Bluetooth devices (a system requirement; see below). The app does not request your location coordinates from the system, does not derive, store or transmit your location, and does not use the permission in the background.</p>
@@ -78,7 +83,7 @@ Developer: KaneVan Studio</p>
 </ul>
 <p>These requests go to the target you specify, to the fixed targets of the one-tap diagnosis, to the DNS service your network uses, to Google Public DNS when you choose to compare, to Globalping when you use Global Ping, to Cloudflare when you use STUN public address or the upstream address translation check, and to whatever the local network tools in Section 1 connect to (devices and the router on your current Wi-Fi, and the iPerf3 server you specify). As with any network connection, the target service, your network operator or equipment along the path may learn connection information such as your IP address. How they handle it is governed by their own policies and is outside this app’s control.</p>
 <p>Internet speed test: after you tap "Open FAST.com" in the confirmation dialog, Frequlio hands the fixed address <code>https://fast.com/</code> to the system to open (usually in a browser); the address carries no diagnostic data. The test is provided by Netflix; Frequlio does not read or keep the result. How Netflix handles test data is governed by the FAST.com privacy statement.</p>
-<p>Apart from diagnostics that you start, the app does not connect to any server on its own.</p>
+<p>Apart from diagnostics that you start, and checking your Pro purchase with Google Play through the Google Play Store on your device (see "Purchasing Frequlio Pro" in Section 1), the app does not connect to any server on its own.</p>
 
 <h2>4. Where data is stored and for how long</h2>
 <ul>
@@ -95,6 +100,7 @@ Developer: KaneVan Studio</p>
 
 <h2>6. Third-party components</h2>
 <p>The app uses open-source libraries for its interface, network connections and local storage (the list is available in the app under Settings → Open-source licenses). These libraries run on your device and do not collect your data for their developers.</p>
+<p>Pro purchases use the Google Play Billing Library provided by Google. It handles purchases and purchase checks through the Google Play Store on your device, and Google processes the related data under its own policies.</p>
 <p>If you install the app from Google Play, Google may process installation and device information under its own policies. That processing is governed by Google’s privacy policy.</p>
 
 <h2>7. Managing your data</h2>
@@ -102,6 +108,7 @@ Developer: KaneVan Studio</p>
 <li>Delete records: in the app, under Tools → History, delete records one by one or all at once, or use Settings → Clear diagnostic records.</li>
 <li>Revoke the location permission: in Android, under Settings → Apps → Frequlio → Permissions.</li>
 <li>Delete data stored by the app: clear the app’s data or uninstall the app. All data the app stored on the device is removed. Files you exported remain in the location you chose.</li>
+<li>Frequlio Pro belongs to the Google account you bought it with, so clearing data or uninstalling does not remove it. After reinstalling or switching phones, connect with the same account to restore it. For refunds or other purchase issues, follow Google Play's instructions.</li>
 </ul>
 <p>To have your problem-report emails deleted, contact us at the address in Section 10.</p>
 
