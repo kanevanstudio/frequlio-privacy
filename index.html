@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><a href="en.html" lang="en">English</a></p>
 <h1>Frequlio 隱私權政策</h1>
-<p class="meta">生效日期：2026 年 11 月 29 日<br>
+<p class="meta">生效日期：2026 年 12 月 1 日<br>
 適用範圍：Android App「Frequlio」（套件名稱 <code>com.frequlio.wifitools</code>）<br>
 開發者：KaneVan Studio</p>
 
@@ -20,6 +20,7 @@
 <li>Frequlio 不會把你的資料傳送到開發者的伺服器；開發者沒有為這個 App 架設任何伺服器。</li>
 <li>Frequlio 沒有廣告，也沒有內建分析、追蹤或當機回報的第三方 SDK。購買 Pro 使用的 Google Play 帳單程式庫會把它自己的運作紀錄傳給 Google（見第 6 節）。</li>
 <li>診斷紀錄只存在你的裝置上，你可以隨時刪除。</li>
+<li>例外：「網際網路測速（M-Lab）」經你每次確認後，手機直接連到 M-Lab；M-Lab 會公開你的公網 IP 位址、測試時間與測量資料並無限期保存（見第 3 節）。</li>
 <li>Frequlio 可免費下載使用；進階功能可一次購買 Frequlio Pro，付款由 Google Play 處理，Frequlio 不會收到你的信用卡號。</li>
 </ul>
 
@@ -82,7 +83,8 @@
 <li>一鍵完整診斷：使用 Wi-Fi 等適用網路時，先與你的路由器（預設閘道）建立 TCP 連線（使用行動數據時略過這一步）；再連到 Google 的固定測試目標：與 <code>8.8.8.8</code> 建立 TCP 連線、透過系統 DNS 查詢 <code>connectivitycheck.gstatic.com</code>，並對 <code>https://connectivitycheck.gstatic.com/generate_204</code> 送出一次 HTTPS 請求。Google 會因此看到你的 IP 位址；它如何處理這些資訊，依 Google 的隱私權政策而定。</li>
 </ul>
 <p>這些請求的對象是你指定的目標、一鍵完整診斷的固定目標、你的網路所使用的 DNS 服務，你選擇比較時的 Google Public DNS，你使用全球 Ping 時的 Globalping，你使用 STUN 出口位址或上游位址轉換檢查時的 Cloudflare，以及第 1 節區網工具連線的對象（目前 Wi-Fi 上的裝置與路由器，以及你指定的 iPerf3 伺服器）。如同任何網路連線，目標服務、你的網路業者或中間的網路設備，可能因此得知你的 IP 位址等連線資訊；它們如何處理這些資訊，依各自的政策而定，不在本 App 的控制範圍內。</p>
-<p>網際網路測速：在確認視窗按下「開啟 FAST.com」後，Frequlio 會把固定網址 <code>https://fast.com/</code> 交給系統開啟（通常是瀏覽器），網址不帶任何診斷資料。測試由 Netflix 提供，Frequlio 不會讀取或保存測速結果；Netflix 如何處理測試資料，依 FAST.com 的隱私聲明而定。</p>
+<p>網際網路測速（M-Lab）：每次測試前都會先請你確認；按下「開始測速」後，手機直接連線到 Measurement Lab（M-Lab）的服務：先向 <code>locate.measurementlab.net</code> 取得最近的測試節點，再連到該節點測試下載與上傳。M-Lab 會收集你的公網 IP 位址、測試時間與測量資料，公開在開放資料集中並無限期保存；測試開始後取消，已送出的資料不會撤回，Frequlio 也無法替你刪除 M-Lab 的資料。KaneVan Studio 不設伺服器接收這些資料。Frequlio 只在本機診斷歷史保存測速摘要（時間、下載、上傳、最低 TCP 往返延遲、各方向測量時間、是否受流量限制、連線類型、測速服務與節點城市），不保存公網 IP、節點主機名稱、網址或測試識別碼；刪除 Frequlio 裡的紀錄，只會刪除手機上的摘要。M-Lab 如何處理資料，依 <a href="https://www.measurementlab.net/privacy/">M-Lab 隱私權政策</a>而定。</p>
+<p>FAST.com 測速：在確認視窗按下「開啟 FAST.com」後，Frequlio 會把固定網址 <code>https://fast.com/</code> 交給系統開啟（通常是瀏覽器），網址不帶任何診斷資料。測試由 Netflix 提供，Frequlio 不會讀取或保存測速結果；Netflix 如何處理測試資料，依 FAST.com 的隱私聲明而定。</p>
 <p>除了你主動執行的診斷，以及確認 Pro 購買狀態時透過裝置上的 Google Play 商店向 Google Play 查詢（見第 1 節「購買 Frequlio Pro」）之外，App 不會自行連線到任何伺服器。</p>
 
 <h2>4. 資料保存在哪裡、保存多久</h2>

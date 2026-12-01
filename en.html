@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><a href="index.html" lang="zh-Hant-TW">繁體中文</a></p>
 <h1>Frequlio Privacy Policy</h1>
-<p class="meta">Effective date: November 29, 2026<br>
+<p class="meta">Effective date: December 1, 2026<br>
 Applies to: the Android app “Frequlio” (package name <code>com.frequlio.wifitools</code>)<br>
 Developer: KaneVan Studio</p>
 
@@ -20,6 +20,7 @@ Developer: KaneVan Studio</p>
 <li>Frequlio does not send your data to developer-operated servers. The developer operates no server for this app.</li>
 <li>Frequlio contains no ads and no third-party analytics, tracking or crash-reporting SDKs. The Google Play Billing Library used for Pro purchases sends its own operational logs to Google (see Section 6).</li>
 <li>Diagnostic records are stored only on your device, and you can delete them at any time.</li>
+<li>Exception: with "Internet speed test (M-Lab)", after you confirm each test, the phone connects directly to M-Lab; M-Lab publishes your public IP address, the test time and the measurements and keeps them indefinitely (see section 3).</li>
 <li>Frequlio is free to download and use. Advanced features are available through a one-time Frequlio Pro purchase; payment is handled by Google Play, and Frequlio does not receive your card number.</li>
 </ul>
 
@@ -82,7 +83,8 @@ Developer: KaneVan Studio</p>
 <li>One-tap diagnosis: on Wi-Fi and other applicable networks, opens TCP connections to your router (default gateway) first (this step is skipped on mobile data); it then contacts fixed Google test targets: a TCP connection to <code>8.8.8.8</code>, a lookup of <code>connectivitycheck.gstatic.com</code> through the system DNS, and one HTTPS request to <code>https://connectivitycheck.gstatic.com/generate_204</code>. Google can therefore see your IP address; how it handles that information is governed by Google’s privacy policy.</li>
 </ul>
 <p>These requests go to the target you specify, to the fixed targets of the one-tap diagnosis, to the DNS service your network uses, to Google Public DNS when you choose to compare, to Globalping when you use Global Ping, to Cloudflare when you use STUN public address or the upstream address translation check, and to whatever the local network tools in Section 1 connect to (devices and the router on your current Wi-Fi, and the iPerf3 server you specify). As with any network connection, the target service, your network operator or equipment along the path may learn connection information such as your IP address. How they handle it is governed by their own policies and is outside this app’s control.</p>
-<p>Internet speed test: after you tap "Open FAST.com" in the confirmation dialog, Frequlio hands the fixed address <code>https://fast.com/</code> to the system to open (usually in a browser); the address carries no diagnostic data. The test is provided by Netflix; Frequlio does not read or keep the result. How Netflix handles test data is governed by the FAST.com privacy statement.</p>
+<p>Internet speed test (M-Lab): you are asked to confirm before every test. After you tap "Start test", the phone connects directly to Measurement Lab (M-Lab) services: it first asks <code>locate.measurementlab.net</code> for the nearest test server, then connects to that server to test download and upload. M-Lab collects your public IP address, the test time and the measurements, publishes them in an open dataset and keeps them indefinitely; cancelling after the test starts does not withdraw data already sent, and Frequlio cannot delete M-Lab's data for you. KaneVan Studio runs no server that receives this data. Frequlio keeps only a test summary in the on-device diagnostic history (time, download, upload, lowest TCP round-trip time, measured time for each direction, whether it was data-limited, connection type, test service and server city); it does not keep your public IP, server host name, address or test identifier. Deleting the Frequlio record only deletes the summary on the phone. How M-Lab handles data is governed by the <a href="https://www.measurementlab.net/privacy/">M-Lab privacy policy</a>.</p>
+<p>FAST.com speed test: after you tap "Open FAST.com" in the confirmation dialog, Frequlio hands the fixed address <code>https://fast.com/</code> to the system to open (usually in a browser); the address carries no diagnostic data. The test is provided by Netflix; Frequlio does not read or keep the result. How Netflix handles test data is governed by the FAST.com privacy statement.</p>
 <p>Apart from diagnostics that you start, and checking your Pro purchase with Google Play through the Google Play Store on your device (see "Purchasing Frequlio Pro" in Section 1), the app does not connect to any server on its own.</p>
 
 <h2>4. Where data is stored and for how long</h2>
